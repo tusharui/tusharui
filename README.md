@@ -1,118 +1,120 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · tusharui</sub></p>
-<h1>Tushar</h1>
-<h2>Backend or systems engineer</h2>
-<p>full stack ai engineer
-Available for full time roles 
- Contact: workwithtushar81@gmail.com</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0d1117&amp;height=190&amp;section=header&amp;text=TUSHAR&amp;fontSize=78&amp;fontColor=7dcfff&amp;animation=fadeIn&amp;desc=PRODUCTS%20FOR%20REAL%20PROBLEMS%20AND%20ENGINEERING%20EXPERIMENTS&amp;descFontSize=16&amp;descAlignY=72&amp;descColor=9ece6a" width="100%" alt="Tushar builds products for real problems and engineering experiments" />
 
-<p><a href="https://github.com/tusharui">GitHub</a> &nbsp;·&nbsp; <a href="https://x.com/tusharuii">X</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/157228826?u=c63adcf6eb98dc59704eb1b5f0848dd87bdc384c&amp;v=4" width="180" alt="Tushar GitHub avatar" />
-</td>
-</tr>
-</table>
+<br />
+
+<img src="https://avatars.githubusercontent.com/u/157228826?u=c63adcf6eb98dc59704eb1b5f0848dd87bdc384c&amp;v=4" width="120" height="120" alt="Tushar's GitHub avatar" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;pause=1400&amp;color=7dcfff&amp;center=true&amp;width=760&amp;lines=Backend%20and%20systems%20engineer;Full%20stack%20AI%20engineer;Products%20that%20make%20life%20easier;Engineering%20experiments%20in%20public;Open%20to%20full-time%20roles" width="100%" alt="Backend and systems engineer, building products and running engineering experiments" />
+
+<p>
+<a href="mailto:workwithtushar81@gmail.com"><img src="https://img.shields.io/badge/Status-Open%20to%20work-2ea043?style=for-the-badge&amp;logo=checkmarx&amp;logoColor=white" alt="Open to work" /></a>
+<a href="https://github.com/tusharui"><img src="https://img.shields.io/badge/GitHub-tusharui-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+<a href="https://x.com/tusharuii"><img src="https://img.shields.io/badge/X-%40tusharuii-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
+<a href="mailto:workwithtushar81@gmail.com"><img src="https://img.shields.io/badge/Email-workwithtushar81-1a1b26?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</p>
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
-
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Jupyter Notebook · Python · Go</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>26 repositories · 5 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>740 contributions · 84 active days</p></td>
+<td width="33%" align="center"><b>🎯 ROLE FIT</b><br /><sub>Product-minded engineer<br />Backend, systems, AI</sub></td>
+<td width="33%" align="center"><b>🧪 PUBLIC PROOF</b><br /><sub>26 repositories, 5 stars<br />74 PRs in the last year</sub></td>
+<td width="33%" align="center"><b>🔥 MOMENTUM</b><br /><sub>823 contributions all-time<br />13-day longest streak</sub></td>
 </tr>
 </table>
 
-<p><sub>full stack ai engineer
-Available for full time roles 
- Contact: workwithtushar81@gmail.com</sub></p>
+<table width="100%"><tr><td><b>🔴 🟡 🟢</b> &nbsp;<sub>~/tusharui/about.md</sub></td></tr></table>
 
-<h2>Proof at a glance</h2>
+```text
+$ cat about.md
+
+I build products that solve real problems and make people's lives easier.
+I also run engineering experiments that turn what if into working code.
+
+Python and Go in the backend. TypeScript at the edge.
+Shipping in public, one repo at a time.
+```
+
+## 📊 Live signal
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong>26</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>5</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>740</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>21</strong><br /><sub>Followers</sub></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=tusharui&amp;show_icons=true&amp;theme=tokyonight" alt="Tushar's GitHub stats: stars, commits, pull requests and issues" /></td>
+<td width="50%" align="center"><img src="https://streak-stats.demolab.com?user=tusharui&amp;theme=tokyonight" alt="Tushar's contribution streak" /></td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=tusharui"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Tushar GitHub proof metrics" />
-</picture></a>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharui&amp;layout=compact&amp;theme=tokyonight" alt="Most used languages" />
 </p>
 
-<h2>Selected work</h2>
+## 🛠️ Products that make life easier
 
 <table width="100%">
 <tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&repos=tusharui%2Fllm-gateway%2Ctusharui%2Fluman%2Ctusharui%2Finvoicer&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&repos=tusharui%2Fllm-gateway%2Ctusharui%2Fluman%2Ctusharui%2Finvoicer&v=recruiter-projects-1&mode=dark" width="100%" alt="Tushar selected projects" />
-</picture>
+<td width="50%" valign="top">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=tusharui&amp;repo=invoicer&amp;theme=tokyonight" width="100%" alt="invoicer repository card" />
+<p><b><a href="https://github.com/tusharui/invoicer">invoicer</a></b> lets you sign in, create invoices, download them and email them as PDFs. Less admin, more doing.</p>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/tusharui/llm-gateway">llm-gateway</a></h3>
-<p>A multi-provider LLM gateway — one OpenAI-compatible API in front of Groq, Gemini and OpenRouter, with auto-routing, caching, failover and a Next.js d</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/tusharui/llm-gateway">Read the repository →</a></p>
+<td width="50%" valign="top">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=tusharui&amp;repo=sweep&amp;theme=tokyonight" width="100%" alt="sweep repository card" />
+<p><b><a href="https://github.com/tusharui/sweep">sweep</a></b> is a privacy-first desktop cleanup app. You pick the folders, review every file, and nothing gets deleted without your say-so.</p>
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/tusharui/luman">luman</a></h3><p>Local Rag Engine run without any api key</p><p><sub>Python · ⭐ 2</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/tusharui/invoicer">invoicer</a></h3><p>A simple, modern invoicing app. Users sign in, create invoices, view them, download them as an image, and email them to clients as a PDF all from the</p><p><sub>TypeScript · ⭐ 3</sub></p></td>
-</tr>
-</table>
+<p><sub>Also running engineering experiments in public. Ideas tested in code, not just on paper.</sub></p>
 
-<h2>Technical toolkit</h2>
+## 🧰 Toolkit
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,go,typescript,javascript,react,nextjs,nodejs,postgresql,docker,git" width="480" alt="Python, Go, TypeScript, JavaScript, React, Next.js, Node.js, PostgreSQL, Docker and Git" />
+</p>
+
+## 📈 Consistency over intensity
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Tushar technology stack" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=tusharui&amp;theme=github-dark&amp;v=recruiter-heatmap-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=tusharui&amp;theme=github-dark&amp;v=recruiter-heatmap-1&amp;mode=dark" width="100%" alt="Tushar's GitHub contribution activity" />
 </picture>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>42% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>32% of public code</sub></td>
-<td width="20%" align="center"><strong>Go</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>11% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+## 🚀 Right now
 
-<h2>Consistency signal</h2>
+- 🛠️ Shipping products that remove friction from everyday work
+- 🔬 Running engineering experiments by testing ideas in code, in public
+- ⚡ Going deeper on LLM infrastructure, distributed systems and evals
+- 📝 Writing about what I learn along the way
+- 📬 Open to thoughtful backend, systems and AI engineering roles
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=tusharui&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157228826%3Fu%3Dc63adcf6eb98dc59704eb1b5f0848dd87bdc384c%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Tushar contribution activity" />
-</picture>
-</p>
+<details>
+<summary><b>How I work (click to expand)</b></summary>
+
+- Start with the problem, not the technology
+- Design for the failure modes, not just the happy path
+- Prefer simple, observable systems over clever ones
+- Ship small, ship often, and leave the repo readable
+- Care about the developer experience as much as the code
+
+</details>
 
 <hr />
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/tusharui">GitHub</a><br /><a href="https://x.com/tusharuii">X</a></td>
+<td width="65%" valign="middle"><h2>Let's build something useful.</h2><p>Open to full-time roles, ambitious products and hard engineering problems.</p></td>
+<td width="35%" valign="middle" align="right">
+<a href="mailto:workwithtushar81@gmail.com">Email me</a><br />
+<a href="https://github.com/tusharui">GitHub</a><br />
+<a href="https://x.com/tusharuii">X</a>
+</td>
 </tr>
 </table>
 
-<p align="center"><sub>Tushar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=tusharui">GitSkins</a></sub></p>
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=tusharui&amp;color=blueviolet&amp;label=profile%20views&amp;style=for-the-badge" alt="Profile views" />
+<br /><sub>Tushar, built with ☕ and too many terminal tabs</sub>
+</p>
